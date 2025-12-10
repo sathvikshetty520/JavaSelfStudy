@@ -11,6 +11,7 @@ public class Calculator {
         int sum = addNumbers(firstNumber, secondNumber);
         System.out.println("Sum is: " + sum);
         System.out.println("This is the modified version!");
+        logMessage("Feature branch: Logging added!");
     }
 
     /**
@@ -23,4 +24,7 @@ public class Calculator {
     private static int addNumbers(int a, int b) {
         return a + b;
     }
+    private static void logMessage(String msg) {
+    System.out.println("[LOG] " + msg);
+}
 }
