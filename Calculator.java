@@ -10,6 +10,7 @@ public class Calculator {
 
         int sum = addNumbers(firstNumber, secondNumber);
         System.out.println("Sum is: " + sum);
+        System.out.println("This is the modified version!");
     }
 
     /**
